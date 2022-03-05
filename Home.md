@@ -27,7 +27,7 @@ Thank you to all the Translators who provide the ability for us to be multilingu
 
 # Syntax
 
-`( )` - sub command
+`( )` - sub command <br>
 `< >` - required <br>
 `[ ]` - optional <br>
 `|` - choice <br>
