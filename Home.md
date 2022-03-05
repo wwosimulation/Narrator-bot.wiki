@@ -24,3 +24,10 @@ Originally created by: [Ashish#0540](https://github.com/3061LRTAGSPKJMORMRT)
 
 Thank you to all the Staff who come up with new ideas for the bot, and to everyone who has joined a Testes Gae or a Beta Testes game.  
 Thank you to all the Translators who provide the ability for us to be multilingual, both in the server and in our games.
+
+# Syntax
+
+`( )` - sub command
+`< >` - required <br>
+`[ ]` - optional <br>
+`|` - choice <br>
