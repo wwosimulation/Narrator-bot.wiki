@@ -2,6 +2,8 @@
 Badges are small rewards you can earn during your time on the server. They are honored with 5 gems each and are displayed in your <a href="https://github.com/wwosimulation/Narrator-bot/wiki/Commands#profile">profile</a> or can be shown with <a href="https://github.com/wwosimulation/Narrator-bot/wiki/Commands#badges">badges</a>.
 </p>
 
+<a href="#Staff">ok</a>
+
 ## Available Badges
 
 <i>Click on the small arrow to show more details.</i>
