@@ -7,7 +7,7 @@ Badges are small rewards you can earn during your time on the server. They are h
 <i>Click on the small arrow to show more details.</i>
 
 <div id="ActivePlayer">
-    <details>
+    <details open>
         <summary>Active Player</summary>
         <b>Requirements:</b> 
         <ul>
@@ -19,28 +19,28 @@ Badges are small rewards you can earn during your time on the server. They are h
 </div>
 
 <div id="BetaTester">
-    <details>
+    <details open>
         <summary>Beta tester</summary>
         <b>Requirement:</b> Help the dev team spotting errors and test not yet released features.
     </details>
 </div>
 
 <div id="InteractionTester">
-    <details>
+    <details open>
         <summary>Interaction tester</summary>
         <b>Requirement:</b> Help testing 5 interactions in the app.
     </details>
 </div>
 
 <div id="ItemRouletteMaster">
-    <details>
+    <details open>
         <summary>Item roulette master</summary>
         <b>Requirement:</b> Get all roles from the item roulette.
     </details>
 </div>
 
 <div id="ProPlayer">
-    <details>
+    <details open>
         <summary>Pro Player</summary>
         <b>Requirements:</b> 
         <ul>
@@ -52,14 +52,14 @@ Badges are small rewards you can earn during your time on the server. They are h
 </div>
 
 <div id="Staff">
-    <details>
+    <details open>
         <summary>Staff</summary>
         <b>Requirement:</b> Be part of the Staff team.
     </details>
 </div>
 
 <div id="Suggestor">
-    <details>
+    <details open>
         <summary>Suggestor</summary>
         <b>Requirement:</b> Suggest 5 new features.
     </details>
