@@ -51,4 +51,4 @@ Badges are small rewards you can earn during your time on the server. They are h
 
 ## New Badges
 
-New badges can be added any time. Keep checking [#updates](https://discord.com/channels/465795320526274561/606123881824256000) or the [badges tracker](https://github.com/wwosimulation/tracker/issues/350) to get to know them as soon as possible. Anyone can suggest new badges in the [badges tracker](https://github.com/wwosimulation/tracker/issues/350) or by using the [`/suggest`](https://github.com/wwosimulation/Narrator-bot/wiki/Commands#suggest) command
+New badges can be added any time. Keep checking [#updates](https://discord.com/channels/465795320526274561/606123881824256000) or the [badges tracker](https://github.com/wwosimulation/tracker/issues/350) to get to know them as soon as possible. Anyone can suggest new badges in the [badges tracker](https://github.com/wwosimulation/tracker/issues/350) or by using the [`/suggest`](https://github.com/wwosimulation/Narrator-bot/wiki/Commands#suggest) command.
