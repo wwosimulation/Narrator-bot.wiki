@@ -2,6 +2,8 @@ Badges are small rewards you can earn during your time on the server. They are h
 
 ## Available Badges
 
+<i>Click on the small arrow to show more details.</i>
+
 <details>
 <summary>Active Player</summary>
 <b>Requirements:</b> 
@@ -19,7 +21,7 @@ Badges are small rewards you can earn during your time on the server. They are h
 
 <details>
 <summary>Interaction tester</summary>
-<b>Requirement:</b> Help testing interactions in the app.
+<b>Requirement:</b> Help testing 5 interactions in the app.
 </details>
 
 <details>
